@@ -1146,6 +1146,7 @@ html,.modal-overlay .modal{scroll-behavior:auto}.modal-overlay .modal{overscroll
 .store-header nav{padding:.65rem max(12px,3vw);gap:.65rem;display:flex;flex-wrap:wrap;background:#21180f}
 .store-header .nav-logo{margin-right:auto}
 .store-header .nav-links{display:flex;flex-wrap:wrap;gap:.5rem 1rem}
+.store-header .nav-zodiac{white-space:nowrap}.store-header .nav-coming-soon{color:var(--amber);letter-spacing:.04em;text-transform:none;font-size:.9em}
 .store-header .cart-btn{white-space:nowrap;padding:.55rem .65rem}
 section[id],footer[id]{scroll-margin-top:var(--header-space,140px)}
 @media(max-width:940px){.store-header .nav-links{order:3;width:100%;padding:0;justify-content:center}.store-header .nav-links a{font-size:.66rem;letter-spacing:.08em}.store-header .shipping-bar{gap:.25rem .65rem}}
@@ -1193,7 +1194,7 @@ section[id],footer[id]{scroll-margin-top:var(--header-space,140px)}
 <nav>
   <a href="#" class="nav-logo">Spark A Scents PDX</a>
   <ul class="nav-links">
-    <li><a href="#shop">Candles</a></li><li><a href="#melts">Wax Melts</a></li><li><a href="#relics">Wax Relics</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#zodiac">Zodiac</a></li><li><a href="#story">Our Story</a></li><li><a href="#contact">Contact</a></li>
+    <li><a href="#shop">Candles</a></li><li><a href="#melts">Wax Melts</a></li><li><a href="#relics">Wax Relics</a></li><li><a href="#pricing">Pricing</a></li><li><a class="nav-zodiac" href="#zodiac">Zodiac <span class="nav-coming-soon">— Coming Soon</span></a></li><li><a href="#story">Our Story</a></li><li><a href="#contact">Contact</a></li>
   </ul>
   <button class="cart-btn" id="cartOpen" type="button">🛒 Cart (<span id="cartCount">0</span>)</button>
 </nav></header>
